@@ -1,0 +1,152 @@
+{
+  "chains": [
+    {
+      "slug": "ethereum",
+      "name": "Ethereum Mainnet",
+      "chain_id": 1,
+      "sample_contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/eth_mainnet/public" },
+        { "provider": "PublicNode", "url": "https://ethereum-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://eth.drpc.org" }
+      ]
+    },
+    {
+      "slug": "base",
+      "name": "Base Mainnet",
+      "chain_id": 8453,
+      "sample_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/base_mainnet/public" },
+        { "provider": "Base Official", "url": "https://mainnet.base.org" },
+        { "provider": "PublicNode", "url": "https://base-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://base.drpc.org" }
+      ]
+    },
+    {
+      "slug": "arbitrum",
+      "name": "Arbitrum One",
+      "chain_id": 42161,
+      "sample_contract": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/arb_mainnet/public" },
+        { "provider": "Arbitrum Official", "url": "https://arb1.arbitrum.io/rpc" },
+        { "provider": "PublicNode", "url": "https://arbitrum-one-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://arbitrum.drpc.org" }
+      ]
+    },
+    {
+      "slug": "optimism",
+      "name": "OP Mainnet",
+      "chain_id": 10,
+      "sample_contract": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/op_mainnet/public" },
+        { "provider": "Optimism Official", "url": "https://mainnet.optimism.io" },
+        { "provider": "PublicNode", "url": "https://optimism-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://optimism.drpc.org" }
+      ]
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon PoS",
+      "chain_id": 137,
+      "sample_contract": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/polygon_mainnet/public" },
+        { "provider": "PublicNode", "url": "https://polygon-bor-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://polygon.drpc.org" }
+      ]
+    },
+    {
+      "slug": "bsc",
+      "name": "BNB Smart Chain",
+      "chain_id": 56,
+      "sample_contract": "0x55d398326f99059fF775485246999027B3197955",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/bsc_mainnet/public" },
+        { "provider": "BNB Official", "url": "https://bsc-dataseed.bnbchain.org" },
+        { "provider": "PublicNode", "url": "https://bsc-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://bsc.drpc.org" }
+      ]
+    },
+    {
+      "slug": "hyperevm",
+      "name": "HyperEVM",
+      "chain_id": 999,
+      "sample_contract": "0x5555555555555555555555555555555555555555",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public" },
+        { "provider": "Hyperliquid Official", "url": "https://rpc.hyperliquid.xyz/evm" },
+        { "provider": "dRPC", "url": "https://hyperliquid.drpc.org" }
+      ]
+    },
+    {
+      "slug": "unichain",
+      "name": "Unichain",
+      "chain_id": 130,
+      "sample_contract": "0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/unichain_mainnet/public" },
+        { "provider": "Unichain Official", "url": "https://mainnet.unichain.org" },
+        { "provider": "PublicNode", "url": "https://unichain-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://unichain.drpc.org" }
+      ]
+    },
+    {
+      "slug": "berachain",
+      "name": "Berachain",
+      "chain_id": 80094,
+      "sample_contract": "0x6969696969696969696969696969696969696969",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/berachain_mainnet/public" },
+        { "provider": "Berachain Official", "url": "https://rpc.berachain.com" },
+        { "provider": "PublicNode", "url": "https://berachain-rpc.publicnode.com" },
+        { "provider": "dRPC", "url": "https://berachain.drpc.org" }
+      ]
+    },
+    {
+      "slug": "worldchain",
+      "name": "World Chain",
+      "chain_id": 480,
+      "sample_contract": "0x79A02482A880bCE3F13e09Da970dC34db4CD24d1",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/world_mainnet/public" },
+        { "provider": "World Chain Official", "url": "https://worldchain-mainnet.g.alchemy.com/public" },
+        { "provider": "dRPC", "url": "https://worldchain.drpc.org" }
+      ]
+    },
+    {
+      "slug": "soneium",
+      "name": "Soneium",
+      "chain_id": 1868,
+      "sample_contract": "0x4200000000000000000000000000000000000006",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/soneium_mainnet/public" },
+        { "provider": "Soneium Official", "url": "https://rpc.soneium.org" },
+        { "provider": "dRPC", "url": "https://soneium.drpc.org" }
+      ]
+    },
+    {
+      "slug": "ink",
+      "name": "Ink",
+      "chain_id": 57073,
+      "sample_contract": "0x4200000000000000000000000000000000000006",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/ink_mainnet/public" },
+        { "provider": "Ink Official", "url": "https://rpc-gel.inkonchain.com" },
+        { "provider": "dRPC", "url": "https://ink.drpc.org" }
+      ]
+    },
+    {
+      "slug": "robinhood",
+      "name": "Robinhood Chain",
+      "chain_id": 4663,
+      "sample_contract": "0x0000000000000000000000000000000000000000",
+      "rpcs": [
+        { "provider": "BlockVectra", "url": "https://api.blockvectra.com/v1/robinhood_mainnet/public" },
+        { "provider": "Robinhood Official", "url": "https://rpc.mainnet.chain.robinhood.com" }
+      ]
+    }
+  ]
+}
