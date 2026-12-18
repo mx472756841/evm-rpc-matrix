@@ -1,6 +1,6 @@
 # Public EVM RPC Benchmark & Free-Tier Matrix
 
-> Last updated: `2026-12-18T08:12:42Z` | Chains: `13` | Healthy public endpoints: `43/44`
+> Last updated: `2026-12-18T08:16:18Z` | Chains: `13` | Healthy public endpoints: `42/44`
 >
 > Automated daily run via GitHub Actions using [`bench.py`](./bench.py) and [`doctor.py`](./doctor.py). All endpoints are probed with identical per-host throttled JSON-RPC requests. PRs to add or update endpoints are welcome.
 
@@ -8,10 +8,10 @@
 
 | Provider | Chains Healthy | Avg Success | Fresh Head (Lag <= 1) | `eth_getLogs` >= 100 blk | Browser CORS | Batch 10 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **BlockVectra** | `13/13` | `97.4%` | `11/13` | `10/13` | `13/13` | `10/13` |
-| **dRPC** | `11/12` | `100.0%` | `6/11` | `9/11` | `11/11` | `1/11` |
-| **Chain Official (per-chain)** | `11/11` | `100.0%` | `6/11` | `8/11` | `11/11` | `11/11` |
-| **PublicNode** | `8/8` | `100.0%` | `5/8` | `5/8` | `8/8` | `8/8` |
+| **BlockVectra** | `13/13` | `100.0%` | `13/13` | `10/13` | `13/13` | `11/13` |
+| **Chain Official (per-chain)** | `11/11` | `100.0%` | `0/11` | `8/11` | `11/11` | `11/11` |
+| **dRPC** | `10/12` | `100.0%` | `1/10` | `9/10` | `10/10` | `1/10` |
+| **PublicNode** | `8/8` | `100.0%` | `1/8` | `5/8` | `8/8` | `8/8` |
 
 ## 2. Keyed Free-Tier Limits & Pay-As-You-Go Reference
 
@@ -37,107 +37,107 @@ Public keyless endpoints are rate-limited by IP. When moving to a keyed free tie
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **PublicNode** | ✅ 100% | `0` | `1` blk | ✅ | ✅ | `1875.2 / 2394.3 ms` | `https://ethereum-rpc.publicnode.com` |
-| **dRPC** | ✅ 100% | `0` | `1` blk | ✅ | ❌ | `1909.4 / 4098.8 ms` | `https://eth.drpc.org` |
-| **BlockVectra** | ✅ 100% | `0` | `1` blk (addr) | ✅ | ✅ | `1408.9 / 3389.8 ms` | `https://api.blockvectra.com/v1/eth_mainnet/public` |
+| **PublicNode** | ✅ 100% | `1` | `1` blk | ✅ | ✅ | `69.6 / 81.5 ms` | `https://ethereum-rpc.publicnode.com` |
+| **dRPC** | ✅ 100% | `1` | `1` blk | ✅ | ❌ | `64.8 / 83.1 ms` | `https://eth.drpc.org` |
+| **BlockVectra** | ✅ 100% | `0` | `1` blk (addr) | ✅ | ❌ | `158.3 / 185.4 ms` | `https://api.blockvectra.com/v1/eth_mainnet/public` |
 
 ### Base Mainnet (`chainId: 8453`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **PublicNode** | ✅ 100% | `1` | `1` blk | ✅ | ✅ | `1891.6 / 5746.4 ms` | `https://base-rpc.publicnode.com` |
-| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ❌ | `2490.2 / 3587.4 ms` | `https://api.blockvectra.com/v1/base_mainnet/public` |
-| **dRPC** | ✅ 100% | ⚠️ `22` | `10` blk | ✅ | ❌ | `1466.3 / 2566.5 ms` | `https://base.drpc.org` |
-| **Base Official** | ✅ 100% | ⚠️ `15` | 429 | ✅ | ✅ | `1263.3 / 4084.0 ms` | `https://mainnet.base.org` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `149.3 / 154.6 ms` | `https://api.blockvectra.com/v1/base_mainnet/public` |
+| **PublicNode** | ✅ 100% | ⚠️ `52` | `1` blk | ✅ | ✅ | `70.0 / 83.7 ms` | `https://base-rpc.publicnode.com` |
+| **dRPC** | ✅ 100% | ⚠️ `52` | `10` blk | ✅ | ❌ | `41.9 / 55.1 ms` | `https://base.drpc.org` |
+| **Base Official** | ✅ 100% | ⚠️ `52` | 429 | ✅ | ✅ | `55.3 / 67.9 ms` | `https://mainnet.base.org` |
 
 ### Arbitrum One (`chainId: 42161`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `1652.3 / 3264.1 ms` | `https://api.blockvectra.com/v1/arb_mainnet/public` |
-| **dRPC** | ✅ 100% | `2` | `100` blk | ✅ | ❌ | `1421.3 / 3901.8 ms` | `https://arbitrum.drpc.org` |
-| **Arbitrum Official** | ✅ 100% | ⚠️ `6` | `100` blk | ✅ | ✅ | `1278.4 / 3907.7 ms` | `https://arb1.arbitrum.io/rpc` |
-| **PublicNode** | ✅ 100% | ⚠️ `8` | `1` blk | ✅ | ✅ | `1793.5 / 3380.8 ms` | `https://arbitrum-one-rpc.publicnode.com` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `157.6 / 190.6 ms` | `https://api.blockvectra.com/v1/arb_mainnet/public` |
+| **Arbitrum Official** | ✅ 100% | ⚠️ `40` | `100` blk | ✅ | ✅ | `49.7 / 82.3 ms` | `https://arb1.arbitrum.io/rpc` |
+| **dRPC** | ✅ 100% | ⚠️ `37` | `100` blk | ✅ | ❌ | `66.6 / 74.2 ms` | `https://arbitrum.drpc.org` |
+| **PublicNode** | ✅ 100% | ⚠️ `37` | `1` blk | ✅ | ✅ | `62.1 / 83.7 ms` | `https://arbitrum-one-rpc.publicnode.com` |
 
 ### OP Mainnet (`chainId: 10`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **PublicNode** | ✅ 100% | `1` | `500` blk (addr) | ✅ | ✅ | `1525.1 / 2394.4 ms` | `https://optimism-rpc.publicnode.com` |
-| **Optimism Official** | ✅ 100% | `0` | `1` blk | ✅ | ✅ | `2199.2 / 5252.1 ms` | `https://mainnet.optimism.io` |
-| **dRPC** | ✅ 100% | `0` | `1` blk | ✅ | ❌ | `2445.7 / 2590.0 ms` | `https://optimism.drpc.org` |
-| **BlockVectra** | ⚠️ 67% | `2` | `100` blk (addr) | ✅ | ❌ | `3132.8 / 3775.8 ms` | `https://api.blockvectra.com/v1/op_mainnet/public` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `155.3 / 162.9 ms` | `https://api.blockvectra.com/v1/op_mainnet/public` |
+| **PublicNode** | ✅ 100% | ⚠️ `6` | `1` blk | ✅ | ✅ | `71.2 / 77.9 ms` | `https://optimism-rpc.publicnode.com` |
+| **Optimism Official** | ✅ 100% | ⚠️ `6` | `1` blk | ✅ | ✅ | `206.6 / 322.1 ms` | `https://mainnet.optimism.io` |
+| **dRPC** | ✅ 100% | ⚠️ `6` | `1` blk | ✅ | ❌ | `44.5 / 51.6 ms` | `https://optimism.drpc.org` |
 
 ### Polygon PoS (`chainId: 137`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **dRPC** | ✅ 100% | `1` | `1` blk | ✅ | ✅ | `916.1 / 2257.2 ms` | `https://polygon.drpc.org` |
-| **BlockVectra** | ✅ 100% | `1` | `100` blk (addr) | ✅ | ✅ | `1079.0 / 2260.2 ms` | `https://api.blockvectra.com/v1/polygon_mainnet/public` |
-| **PublicNode** | ✅ 100% | `0` | `1` blk | ✅ | ✅ | `1607.1 / 3370.8 ms` | `https://polygon-bor-rpc.publicnode.com` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `143.0 / 167.1 ms` | `https://api.blockvectra.com/v1/polygon_mainnet/public` |
+| **PublicNode** | ✅ 100% | ⚠️ `9` | `1` blk | ✅ | ✅ | `63.8 / 70.2 ms` | `https://polygon-bor-rpc.publicnode.com` |
+| **dRPC** | ✅ 100% | ⚠️ `9` | `1` blk | ✅ | ✅ | `70.1 / 137.1 ms` | `https://polygon.drpc.org` |
 
 ### BNB Smart Chain (`chainId: 56`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **BlockVectra** | ✅ 100% | `0` | `10` blk (addr) | ✅ | ✅ | `1584.8 / 3265.0 ms` | `https://api.blockvectra.com/v1/bsc_mainnet/public` |
-| **PublicNode** | ✅ 100% | ⚠️ `7` | `1` blk | ✅ | ✅ | `960.9 / 1568.1 ms` | `https://bsc-rpc.publicnode.com` |
-| **BNB Official** | ✅ 100% | ⚠️ `6` | Blocked/Err | ✅ | ✅ | `1493.3 / 1671.1 ms` | `https://bsc-dataseed.bnbchain.org` |
+| **BlockVectra** | ✅ 100% | `0` | `1` blk (addr) | ✅ | ✅ | `159.2 / 164.2 ms` | `https://api.blockvectra.com/v1/bsc_mainnet/public` |
+| **PublicNode** | ✅ 100% | ⚠️ `28` | `1` blk | ✅ | ✅ | `58.6 / 64.6 ms` | `https://bsc-rpc.publicnode.com` |
+| **BNB Official** | ✅ 100% | ⚠️ `28` | Blocked/Err | ✅ | ✅ | `124.2 / 196.6 ms` | `https://bsc-dataseed.bnbchain.org` |
 | **dRPC** | ❌ Down | - | - | - | - | - | `https://bsc.drpc.org` (HTTP 429: {'id': 1, 'jsonrpc': '2.0', 'e) |
 
 ### HyperEVM (`chainId: 999`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **BlockVectra** | ✅ 100% | `1` | `100` blk (addr) | ✅ | ✅ | `2162.3 / 3298.9 ms` | `https://api.blockvectra.com/v1/hyperevm_mainnet/public` |
-| **dRPC** | ✅ 100% | `1` | `100` blk | ✅ | ❌ | `2115.7 / 2607.0 ms` | `https://hyperliquid.drpc.org` |
-| **Hyperliquid Official** | ✅ 100% | `0` | `1` blk (addr) | ✅ | ✅ | `1080.8 / 1509.5 ms` | `https://rpc.hyperliquid.xyz/evm` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ❌ | `144.9 / 145.6 ms` | `https://api.blockvectra.com/v1/hyperevm_mainnet/public` |
+| **dRPC** | ✅ 100% | ⚠️ `10` | `100` blk | ✅ | ❌ | `52.6 / 55.1 ms` | `https://hyperliquid.drpc.org` |
+| **Hyperliquid Official** | ✅ 100% | ⚠️ `10` | `1` blk (addr) | ✅ | ✅ | `169.5 / 177.2 ms` | `https://rpc.hyperliquid.xyz/evm` |
 
 ### Unichain (`chainId: 130`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `4869.8 / 5710.9 ms` | `https://api.blockvectra.com/v1/unichain_mainnet/public` |
-| **PublicNode** | ✅ 100% | ⚠️ `10` | `1` blk | ✅ | ✅ | `1208.0 / 1834.6 ms` | `https://unichain-rpc.publicnode.com` |
-| **Unichain Official** | ✅ 100% | ⚠️ `7` | `1,000` blk | ✅ | ✅ | `1709.5 / 3427.3 ms` | `https://mainnet.unichain.org` |
-| **dRPC** | ✅ 100% | ⚠️ `8` | `100` blk | ✅ | ❌ | `2617.2 / 2845.3 ms` | `https://unichain.drpc.org` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `143.4 / 157.5 ms` | `https://api.blockvectra.com/v1/unichain_mainnet/public` |
+| **PublicNode** | ✅ 100% | ⚠️ `12` | `1` blk | ✅ | ✅ | `59.6 / 65.2 ms` | `https://unichain-rpc.publicnode.com` |
+| **Unichain Official** | ✅ 100% | ⚠️ `13` | `1,000` blk | ✅ | ✅ | `88.7 / 196.0 ms` | `https://mainnet.unichain.org` |
+| **dRPC** | ✅ 100% | ⚠️ `12` | `100` blk | ✅ | ❌ | `140.9 / 142.3 ms` | `https://unichain.drpc.org` |
 
 ### Berachain (`chainId: 80094`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **PublicNode** | ✅ 100% | `1` | `1` blk | ✅ | ✅ | `1557.9 / 3764.5 ms` | `https://berachain-rpc.publicnode.com` |
-| **Berachain Official** | ✅ 100% | `0` | `10` blk | ✅ | ✅ | `3012.9 / 3670.7 ms` | `https://rpc.berachain.com` |
-| **dRPC** | ✅ 100% | `1` | `10` blk | ✅ | ❌ | `2973.4 / 3288.5 ms` | `https://berachain.drpc.org` |
-| **BlockVectra** | ✅ 100% | `1` | `10` blk (addr) | ✅ | ✅ | `2861.1 / 3557.9 ms` | `https://api.blockvectra.com/v1/berachain_mainnet/public` |
+| **BlockVectra** | ✅ 100% | `0` | `10` blk (addr) | ✅ | ✅ | `150.1 / 165.7 ms` | `https://api.blockvectra.com/v1/berachain_mainnet/public` |
+| **PublicNode** | ✅ 100% | ⚠️ `6` | `1` blk | ✅ | ✅ | `64.1 / 94.6 ms` | `https://berachain-rpc.publicnode.com` |
+| **Berachain Official** | ✅ 100% | ⚠️ `6` | `10` blk | ✅ | ✅ | `149.5 / 152.7 ms` | `https://rpc.berachain.com` |
+| **dRPC** | ✅ 100% | ⚠️ `6` | `10` blk | ✅ | ❌ | `35.8 / 42.9 ms` | `https://berachain.drpc.org` |
 
 ### World Chain (`chainId: 480`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `1664.2 / 2936.8 ms` | `https://api.blockvectra.com/v1/world_mainnet/public` |
-| **World Chain Official** | ✅ 100% | `1` | `10` blk | ✅ | ✅ | `2791.8 / 3101.5 ms` | `https://worldchain-mainnet.g.alchemy.com/public` |
-| **dRPC** | ✅ 100% | `2` | Blocked/Err | ✅ | ❌ | `1300.0 / 2526.6 ms` | `https://worldchain.drpc.org` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `143.6 / 160.7 ms` | `https://api.blockvectra.com/v1/world_mainnet/public` |
+| **World Chain Official** | ✅ 100% | ⚠️ `6` | `10` blk | ✅ | ✅ | `87.3 / 110.5 ms` | `https://worldchain-mainnet.g.alchemy.com/public` |
+| **dRPC** | ❌ Down | - | - | - | - | - | `https://worldchain.drpc.org` (eth_getBlockByNumber failed on all sampl) |
 
 ### Soneium (`chainId: 1868`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Soneium Official** | ✅ 100% | `1` | `1,000` blk | ✅ | ✅ | `1576.8 / 1710.9 ms` | `https://rpc.soneium.org` |
-| **dRPC** | ✅ 100% | `1` | `100` blk | ✅ | ❌ | `1144.8 / 2226.6 ms` | `https://soneium.drpc.org` |
-| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ❌ | `2040.1 / 2407.1 ms` | `https://api.blockvectra.com/v1/soneium_mainnet/public` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `141.3 / 158.5 ms` | `https://api.blockvectra.com/v1/soneium_mainnet/public` |
+| **Soneium Official** | ✅ 100% | ⚠️ `6` | `1,000` blk | ✅ | ✅ | `132.5 / 143.8 ms` | `https://rpc.soneium.org` |
+| **dRPC** | ✅ 100% | ⚠️ `6` | `100` blk | ✅ | ❌ | `264.3 / 347.7 ms` | `https://soneium.drpc.org` |
 
 ### Ink (`chainId: 57073`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `3251.4 / 3606.3 ms` | `https://api.blockvectra.com/v1/ink_mainnet/public` |
-| **Ink Official** | ✅ 100% | ⚠️ `4` | `100` blk | ✅ | ✅ | `1938.4 / 2306.5 ms` | `https://rpc-gel.inkonchain.com` |
-| **dRPC** | ✅ 100% | ⚠️ `6` | `100` blk | ✅ | ❌ | `1950.8 / 2761.4 ms` | `https://ink.drpc.org` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `146.8 / 167.6 ms` | `https://api.blockvectra.com/v1/ink_mainnet/public` |
+| **Ink Official** | ✅ 100% | ⚠️ `13` | `100` blk | ✅ | ✅ | `340.3 / 433.0 ms` | `https://rpc-gel.inkonchain.com` |
+| **dRPC** | ✅ 100% | ⚠️ `13` | `100` blk | ✅ | ❌ | `132.7 / 412.0 ms` | `https://ink.drpc.org` |
 
 ### Robinhood Chain (`chainId: 4663`)
 
 | Provider | Status | Head Lag | `eth_getLogs` Cap | CORS | Batch 10 | p50 / p95 | Endpoint |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Robinhood Official** | ✅ 100% | `0` | `100` blk | ✅ | ✅ | `1493.4 / 3152.3 ms` | `https://rpc.mainnet.chain.robinhood.com` |
-| **BlockVectra** | ✅ 100% | ⚠️ `4` | `100` blk (addr) | ✅ | ✅ | `1537.7 / 1743.4 ms` | `https://api.blockvectra.com/v1/robinhood_mainnet/public` |
+| **BlockVectra** | ✅ 100% | `0` | `100` blk (addr) | ✅ | ✅ | `146.7 / 394.3 ms` | `https://api.blockvectra.com/v1/robinhood_mainnet/public` |
+| **Robinhood Official** | ✅ 100% | ⚠️ `41` | `1` blk | ✅ | ✅ | `39.4 / 40.9 ms` | `https://rpc.mainnet.chain.robinhood.com` |
