@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-23T04:31:19Z",
+  "generated_at_utc": "2026-12-24T04:38:05Z",
   "samples_per_endpoint": 5,
   "chains": [
     {
       "slug": "ethereum",
       "name": "Ethereum Mainnet",
       "chain_id": 1,
-      "max_block": 26690721,
+      "max_block": 26697890,
       "endpoints": [
         {
           "url": "https://ethereum-rpc.publicnode.com",
@@ -16,23 +16,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 26690721,
-          "p50_ms": 123.2,
-          "p95_ms": 297.1,
+          "latest_block": 26697889,
+          "p50_ms": 44.1,
+          "p95_ms": 48.1,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 699
+            "sample_logs": 537
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 855
+            "sample_logs": 1340
           },
           "simulate_v1": "supported",
           "provider": "PublicNode",
-          "head_lag": 0
+          "head_lag": 1
         },
         {
           "url": "https://api.blockvectra.com/v1/eth_mainnet/public",
@@ -42,14 +42,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 26690721,
-          "p50_ms": 222.6,
-          "p95_ms": 520.8,
+          "latest_block": 26697890,
+          "p50_ms": 162.5,
+          "p95_ms": 199.3,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 699
+            "sample_logs": 559
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -68,23 +68,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 26690721,
-          "p50_ms": 106.6,
-          "p95_ms": 130.3,
+          "latest_block": 26697889,
+          "p50_ms": 41.9,
+          "p95_ms": 45.9,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 699
+            "sample_logs": 537
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 855
+            "sample_logs": 1340
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 0
+          "head_lag": 1
         }
       ]
     },
@@ -92,7 +92,7 @@
       "slug": "base",
       "name": "Base Mainnet",
       "chain_id": 8453,
-      "max_block": 74049071,
+      "max_block": 74483068,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/base_mainnet/public",
@@ -102,14 +102,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 74049071,
-          "p50_ms": 208.4,
-          "p95_ms": 219.4,
+          "latest_block": 74483068,
+          "p50_ms": 148.4,
+          "p95_ms": 154.5,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 774
+            "sample_logs": 809
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -128,23 +128,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 74049013,
-          "p50_ms": 123.1,
-          "p95_ms": 176.0,
+          "latest_block": 74483012,
+          "p50_ms": 49.0,
+          "p95_ms": 63.5,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 908
+            "sample_logs": 758
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 9
+            "sample_logs": 24
           },
           "simulate_v1": "supported",
           "provider": "PublicNode",
-          "head_lag": 58
+          "head_lag": 56
         },
         {
           "url": "https://base.drpc.org",
@@ -154,23 +154,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 74049013,
-          "p50_ms": 97.4,
-          "p95_ms": 99.9,
+          "latest_block": 74483012,
+          "p50_ms": 39.6,
+          "p95_ms": 48.3,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 908
+            "sample_logs": 758
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 532
+            "sample_logs": 658
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 58
+          "head_lag": 56
         },
         {
           "url": "https://mainnet.base.org",
@@ -180,9 +180,9 @@
           "cors_header": "https://example.com",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 74049013,
-          "p50_ms": 104.5,
-          "p95_ms": 107.9,
+          "latest_block": 74483012,
+          "p50_ms": 41.2,
+          "p95_ms": 49.1,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "rate_limited",
@@ -196,7 +196,7 @@
           },
           "simulate_v1": "supported",
           "provider": "Base Official",
-          "head_lag": 58
+          "head_lag": 56
         }
       ]
     },
@@ -204,7 +204,7 @@
       "slug": "arbitrum",
       "name": "Arbitrum One",
       "chain_id": 42161,
-      "max_block": 535875174,
+      "max_block": 536181543,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/arb_mainnet/public",
@@ -214,14 +214,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 535875174,
-          "p50_ms": 221.2,
-          "p95_ms": 233.8,
+          "latest_block": 536181543,
+          "p50_ms": 140.0,
+          "p95_ms": 147.6,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 266
+            "sample_logs": 397
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -240,23 +240,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 535875137,
-          "p50_ms": 119.9,
-          "p95_ms": 123.7,
+          "latest_block": 536181508,
+          "p50_ms": 54.8,
+          "p95_ms": 72.4,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 1000,
-            "sample_logs": 3015
+            "sample_logs": 2293
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 1340
+            "sample_logs": 1464
           },
           "simulate_v1": "supported",
           "provider": "Arbitrum Official",
-          "head_lag": 37
+          "head_lag": 35
         },
         {
           "url": "https://arbitrum.drpc.org",
@@ -266,23 +266,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 535875140,
-          "p50_ms": 122.7,
-          "p95_ms": 127.2,
+          "latest_block": 536181510,
+          "p50_ms": 43.1,
+          "p95_ms": 53.4,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 291
+            "sample_logs": 390
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 1171
+            "sample_logs": 1467
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 34
+          "head_lag": 33
         },
         {
           "url": "https://arbitrum-one-rpc.publicnode.com",
@@ -292,23 +292,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 535875140,
-          "p50_ms": 121.1,
-          "p95_ms": 145.0,
+          "latest_block": 536181510,
+          "p50_ms": 50.3,
+          "p95_ms": 68.2,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 17
+            "sample_logs": 55
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 18
+            "sample_logs": 12
           },
           "simulate_v1": "supported",
           "provider": "PublicNode",
-          "head_lag": 34
+          "head_lag": 33
         }
       ]
     },
@@ -316,7 +316,7 @@
       "slug": "optimism",
       "name": "OP Mainnet",
       "chain_id": 10,
-      "max_block": 161200706,
+      "max_block": 161244105,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/op_mainnet/public",
@@ -326,14 +326,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 161200706,
-          "p50_ms": 216.2,
-          "p95_ms": 220.8,
+          "latest_block": 161244105,
+          "p50_ms": 149.8,
+          "p95_ms": 154.1,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
-            "max_blocks": 10,
-            "sample_logs": 349
+            "max_blocks": 100,
+            "sample_logs": 490
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -352,23 +352,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 161200700,
-          "p50_ms": 120.1,
-          "p95_ms": 125.1,
+          "latest_block": 161244100,
+          "p50_ms": 44.4,
+          "p95_ms": 46.3,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
-            "max_blocks": 100,
-            "sample_logs": 3235
+            "max_blocks": 500,
+            "sample_logs": 2561
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 82
+            "sample_logs": 42
           },
           "simulate_v1": "supported",
           "provider": "PublicNode",
-          "head_lag": 6
+          "head_lag": 5
         },
         {
           "url": "https://mainnet.optimism.io",
@@ -378,23 +378,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 161200700,
-          "p50_ms": 345.9,
-          "p95_ms": 420.1,
+          "latest_block": 161244100,
+          "p50_ms": 154.9,
+          "p95_ms": 227.5,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
-            "max_blocks": 100,
-            "sample_logs": 3235
+            "max_blocks": 500,
+            "sample_logs": 2561
           },
           "get_logs_wildcard": {
             "status": "ok",
-            "max_blocks": 10,
-            "sample_logs": 856
+            "max_blocks": 1,
+            "sample_logs": 42
           },
           "simulate_v1": "supported",
           "provider": "Optimism Official",
-          "head_lag": 6
+          "head_lag": 5
         },
         {
           "url": "https://optimism.drpc.org",
@@ -404,23 +404,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 161200700,
-          "p50_ms": 100.2,
-          "p95_ms": 104.3,
+          "latest_block": 161244100,
+          "p50_ms": 67.2,
+          "p95_ms": 71.4,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 3235
+            "sample_logs": 457
           },
           "get_logs_wildcard": {
             "status": "ok",
-            "max_blocks": 10,
-            "sample_logs": 856
+            "max_blocks": 1,
+            "sample_logs": 42
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 6
+          "head_lag": 5
         }
       ]
     },
@@ -428,32 +428,32 @@
       "slug": "polygon",
       "name": "Polygon PoS",
       "chain_id": 137,
-      "max_block": 99529788,
+      "max_block": 99587661,
       "endpoints": [
         {
-          "url": "https://polygon-bor-rpc.publicnode.com",
+          "url": "https://api.blockvectra.com/v1/polygon_mainnet/public",
           "ok": true,
           "chain_id": 137,
           "cors_browser_ok": true,
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 99529788,
-          "p50_ms": 120.3,
-          "p95_ms": 144.5,
+          "latest_block": 99587661,
+          "p50_ms": 147.5,
+          "p95_ms": 156.1,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
-            "max_blocks": 100,
-            "sample_logs": 2163
+            "max_blocks": 10,
+            "sample_logs": 86
           },
           "get_logs_wildcard": {
-            "status": "ok",
-            "max_blocks": 1,
-            "sample_logs": 1167
+            "status": "failed",
+            "max_blocks": 0,
+            "detail": "invalid_params"
           },
-          "simulate_v1": "supported",
-          "provider": "PublicNode",
+          "simulate_v1": "disabled",
+          "provider": "BlockVectra",
           "head_lag": 0
         },
         {
@@ -464,38 +464,49 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 99529788,
-          "p50_ms": 121.0,
-          "p95_ms": 142.1,
+          "latest_block": 99587653,
+          "p50_ms": 39.4,
+          "p95_ms": 45.8,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 2163
+            "sample_logs": 1660
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 1167
+            "sample_logs": 679
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 0
+          "head_lag": 8
         },
         {
-          "url": "https://api.blockvectra.com/v1/polygon_mainnet/public",
-          "ok": false,
+          "url": "https://polygon-bor-rpc.publicnode.com",
+          "ok": true,
           "chain_id": 137,
           "cors_browser_ok": true,
           "cors_header": "*",
           "samples": 5,
-          "success_rate": 0.0,
-          "latest_block": null,
-          "p50_ms": null,
-          "p95_ms": null,
-          "error": "eth_getBlockByNumber failed on all samples",
-          "provider": "BlockVectra",
-          "head_lag": null
+          "success_rate": 100.0,
+          "latest_block": 99587653,
+          "p50_ms": 47.7,
+          "p95_ms": 51.2,
+          "batch_10_ok": true,
+          "get_logs_addr": {
+            "status": "ok",
+            "max_blocks": 100,
+            "sample_logs": 1660
+          },
+          "get_logs_wildcard": {
+            "status": "ok",
+            "max_blocks": 1,
+            "sample_logs": 679
+          },
+          "simulate_v1": "supported",
+          "provider": "PublicNode",
+          "head_lag": 8
         }
       ]
     },
@@ -503,7 +514,7 @@
       "slug": "bsc",
       "name": "BNB Smart Chain",
       "chain_id": 56,
-      "max_block": 140961049,
+      "max_block": 141153841,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/bsc_mainnet/public",
@@ -513,14 +524,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 140961049,
-          "p50_ms": 207.8,
-          "p95_ms": 231.6,
+          "latest_block": 141153841,
+          "p50_ms": 152.5,
+          "p95_ms": 156.4,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 892
+            "sample_logs": 936
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -539,23 +550,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 140961021,
-          "p50_ms": 121.5,
-          "p95_ms": 133.1,
+          "latest_block": 141153814,
+          "p50_ms": 39.0,
+          "p95_ms": 46.6,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 2789
+            "sample_logs": 691
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 672
+            "sample_logs": 352
           },
           "simulate_v1": "supported",
           "provider": "PublicNode",
-          "head_lag": 28
+          "head_lag": 27
         },
         {
           "url": "https://bsc-dataseed.bnbchain.org",
@@ -565,9 +576,9 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 140961021,
-          "p50_ms": 226.7,
-          "p95_ms": 239.4,
+          "latest_block": 141153814,
+          "p50_ms": 43.0,
+          "p95_ms": 75.3,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "failed",
@@ -581,34 +592,14 @@
           },
           "simulate_v1": "supported",
           "provider": "BNB Official",
-          "head_lag": 28
+          "head_lag": 27
         },
         {
           "url": "https://bsc.drpc.org",
-          "ok": true,
-          "chain_id": 56,
-          "cors_browser_ok": true,
-          "cors_header": "*",
-          "samples": 5,
-          "success_rate": 20.0,
-          "latest_block": 140961016,
-          "p50_ms": 205.7,
-          "p95_ms": 205.7,
-          "batch_10_ok": false,
-          "get_logs_addr": {
-            "status": "ok",
-            "max_blocks": 1,
-            "sample_logs": 53,
-            "note": "429_at_higher_span"
-          },
-          "get_logs_wildcard": {
-            "status": "rate_limited",
-            "max_blocks": 0,
-            "detail": "HTTP 429"
-          },
-          "simulate_v1": "supported_with_params",
+          "ok": false,
+          "error": "HTTP 429: {'id': 1, 'jsonrpc': '2.0', 'error': {'message': 'You reached Public endpoint rate limit, please upgrade to paid plan', ",
           "provider": "dRPC",
-          "head_lag": 33
+          "head_lag": null
         }
       ]
     },
@@ -616,7 +607,7 @@
       "slug": "hyperevm",
       "name": "HyperEVM",
       "chain_id": 999,
-      "max_block": 54638710,
+      "max_block": 54726957,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public",
@@ -626,14 +617,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 54638710,
-          "p50_ms": 215.7,
-          "p95_ms": 221.3,
-          "batch_10_ok": true,
+          "latest_block": 54726957,
+          "p50_ms": 142.9,
+          "p95_ms": 154.2,
+          "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 102
+            "sample_logs": 64
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -652,23 +643,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 54638699,
-          "p50_ms": 120.7,
-          "p95_ms": 130.1,
+          "latest_block": 54726945,
+          "p50_ms": 67.5,
+          "p95_ms": 272.1,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 104
+            "sample_logs": 75
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 925
+            "sample_logs": 1008
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 11
+          "head_lag": 12
         },
         {
           "url": "https://rpc.hyperliquid.xyz/evm",
@@ -678,23 +669,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 54638699,
-          "p50_ms": 254.2,
-          "p95_ms": 355.5,
+          "latest_block": 54726945,
+          "p50_ms": 190.3,
+          "p95_ms": 209.5,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 32
+            "sample_logs": 1
           },
           "get_logs_wildcard": {
-            "status": "ok",
-            "max_blocks": 1,
-            "sample_logs": 15
+            "status": "failed",
+            "max_blocks": 0,
+            "detail": "rate limited"
           },
-          "simulate_v1": "supported_with_params",
+          "simulate_v1": "disabled",
           "provider": "Hyperliquid Official",
-          "head_lag": 11
+          "head_lag": 12
         }
       ]
     },
@@ -702,7 +693,7 @@
       "slug": "unichain",
       "name": "Unichain",
       "chain_id": 130,
-      "max_block": 67251865,
+      "max_block": 67338665,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/unichain_mainnet/public",
@@ -712,14 +703,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 67251865,
-          "p50_ms": 209.2,
-          "p95_ms": 233.2,
-          "batch_10_ok": false,
+          "latest_block": 67338665,
+          "p50_ms": 172.1,
+          "p95_ms": 436.9,
+          "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 238
+            "sample_logs": 33
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -738,14 +729,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 67251853,
-          "p50_ms": 120.5,
-          "p95_ms": 130.5,
+          "latest_block": 67338653,
+          "p50_ms": 45.3,
+          "p95_ms": 66.4,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 1000,
-            "sample_logs": 2180
+            "sample_logs": 931
           },
           "get_logs_wildcard": {
             "status": "ok",
@@ -764,23 +755,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 67251853,
-          "p50_ms": 251.3,
-          "p95_ms": 265.9,
+          "latest_block": 67338652,
+          "p50_ms": 76.6,
+          "p95_ms": 147.2,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 1000,
-            "sample_logs": 2180
+            "sample_logs": 938
           },
           "get_logs_wildcard": {
             "status": "ok",
-            "max_blocks": 100,
-            "sample_logs": 739
+            "max_blocks": 1000,
+            "sample_logs": 2325
           },
           "simulate_v1": "supported",
           "provider": "Unichain Official",
-          "head_lag": 12
+          "head_lag": 13
         },
         {
           "url": "https://unichain.drpc.org",
@@ -790,19 +781,19 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 67251853,
-          "p50_ms": 206.7,
-          "p95_ms": 292.7,
+          "latest_block": 67338653,
+          "p50_ms": 135.1,
+          "p95_ms": 142.5,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 241
+            "sample_logs": 33
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 739
+            "sample_logs": 159
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
@@ -814,7 +805,7 @@
       "slug": "berachain",
       "name": "Berachain",
       "chain_id": 80094,
-      "max_block": 30492758,
+      "max_block": 30536168,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/berachain_mainnet/public",
@@ -824,14 +815,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 30492758,
-          "p50_ms": 216.8,
-          "p95_ms": 232.4,
+          "latest_block": 30536168,
+          "p50_ms": 145.0,
+          "p95_ms": 155.6,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 148
+            "sample_logs": 155
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -850,23 +841,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 30492753,
-          "p50_ms": 150.0,
-          "p95_ms": 505.8,
+          "latest_block": 30536161,
+          "p50_ms": 53.4,
+          "p95_ms": 55.9,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 1425
+            "sample_logs": 1442
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1,
-            "sample_logs": 77
+            "sample_logs": 32
           },
           "simulate_v1": "supported",
           "provider": "PublicNode",
-          "head_lag": 5
+          "head_lag": 7
         },
         {
           "url": "https://rpc.berachain.com",
@@ -876,23 +867,23 @@
           "cors_header": "https://example.com",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 30492752,
-          "p50_ms": 200.2,
-          "p95_ms": 277.3,
+          "latest_block": 30536161,
+          "p50_ms": 55.8,
+          "p95_ms": 57.6,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 1416
+            "sample_logs": 1442
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 470
+            "sample_logs": 498
           },
           "simulate_v1": "supported",
           "provider": "Berachain Official",
-          "head_lag": 6
+          "head_lag": 7
         },
         {
           "url": "https://berachain.drpc.org",
@@ -902,23 +893,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 30492752,
-          "p50_ms": 107.0,
-          "p95_ms": 179.9,
+          "latest_block": 30536161,
+          "p50_ms": 70.6,
+          "p95_ms": 84.5,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 1416
+            "sample_logs": 1442
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 470
+            "sample_logs": 498
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 6
+          "head_lag": 7
         }
       ]
     },
@@ -926,7 +917,7 @@
       "slug": "worldchain",
       "name": "World Chain",
       "chain_id": 480,
-      "max_block": 39332307,
+      "max_block": 39375708,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/world_mainnet/public",
@@ -936,14 +927,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 39332307,
-          "p50_ms": 211.9,
-          "p95_ms": 227.1,
+          "latest_block": 39375708,
+          "p50_ms": 146.9,
+          "p95_ms": 158.4,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 120
+            "sample_logs": 103
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -962,19 +953,19 @@
           "cors_header": "https://example.com",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 39332301,
-          "p50_ms": 179.4,
-          "p95_ms": 252.4,
+          "latest_block": 39375702,
+          "p50_ms": 52.6,
+          "p95_ms": 82.4,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 129
+            "sample_logs": 115
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 10,
-            "sample_logs": 446
+            "sample_logs": 515
           },
           "simulate_v1": "disabled",
           "provider": "World Chain Official",
@@ -982,18 +973,29 @@
         },
         {
           "url": "https://worldchain.drpc.org",
-          "ok": false,
+          "ok": true,
           "chain_id": 480,
           "cors_browser_ok": true,
           "cors_header": "*",
           "samples": 5,
-          "success_rate": 0.0,
-          "latest_block": null,
-          "p50_ms": null,
-          "p95_ms": null,
-          "error": "eth_getBlockByNumber failed on all samples",
+          "success_rate": 20.0,
+          "latest_block": 39375700,
+          "p50_ms": 103.4,
+          "p95_ms": 103.4,
+          "batch_10_ok": false,
+          "get_logs_addr": {
+            "status": "failed",
+            "max_blocks": 0,
+            "detail": "Temporary internal error. Please retry, trace-id: 3761e7b176350cba98f7c15592f8298b"
+          },
+          "get_logs_wildcard": {
+            "status": "failed",
+            "max_blocks": 0,
+            "detail": "Temporary internal error. Please retry, trace-id: 83b032b63ccd39d94fdaf05e747bb9ad"
+          },
+          "simulate_v1": "supported_with_params",
           "provider": "dRPC",
-          "head_lag": null
+          "head_lag": 8
         }
       ]
     },
@@ -1001,7 +1003,7 @@
       "slug": "soneium",
       "name": "Soneium",
       "chain_id": 1868,
-      "max_block": 32432752,
+      "max_block": 32476152,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/soneium_mainnet/public",
@@ -1011,14 +1013,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 32432752,
-          "p50_ms": 211.6,
-          "p95_ms": 218.8,
-          "batch_10_ok": true,
+          "latest_block": 32476152,
+          "p50_ms": 149.2,
+          "p95_ms": 174.9,
+          "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 11
+            "sample_logs": 2
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -1037,19 +1039,19 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 32432746,
-          "p50_ms": 219.3,
-          "p95_ms": 292.0,
+          "latest_block": 32476146,
+          "p50_ms": 74.9,
+          "p95_ms": 128.0,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 1000,
-            "sample_logs": 65
+            "sample_logs": 53
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 1000,
-            "sample_logs": 863
+            "sample_logs": 793
           },
           "simulate_v1": "supported",
           "provider": "Soneium Official",
@@ -1063,23 +1065,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 32432747,
-          "p50_ms": 394.4,
-          "p95_ms": 541.4,
+          "latest_block": 32476146,
+          "p50_ms": 91.6,
+          "p95_ms": 103.6,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 11
+            "sample_logs": 4
           },
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 107
+            "sample_logs": 72
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
-          "head_lag": 5
+          "head_lag": 6
         }
       ]
     },
@@ -1087,7 +1089,7 @@
       "slug": "ink",
       "name": "Ink",
       "chain_id": 57073,
-      "max_block": 64501847,
+      "max_block": 64588647,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/ink_mainnet/public",
@@ -1097,14 +1099,14 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 64501847,
-          "p50_ms": 212.5,
-          "p95_ms": 230.3,
+          "latest_block": 64588647,
+          "p50_ms": 150.9,
+          "p95_ms": 160.6,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 83
+            "sample_logs": 197
           },
           "get_logs_wildcard": {
             "status": "failed",
@@ -1123,23 +1125,23 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 64501835,
-          "p50_ms": 448.7,
-          "p95_ms": 511.4,
+          "latest_block": 64588634,
+          "p50_ms": 302.1,
+          "p95_ms": 311.8,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 1000,
-            "sample_logs": 1155
+            "sample_logs": 1892
           },
           "get_logs_wildcard": {
             "status": "ok",
-            "max_blocks": 100,
-            "sample_logs": 1671
+            "max_blocks": 10,
+            "sample_logs": 392
           },
           "simulate_v1": "supported",
           "provider": "Ink Official",
-          "head_lag": 12
+          "head_lag": 13
         },
         {
           "url": "https://ink.drpc.org",
@@ -1149,19 +1151,19 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 64501834,
-          "p50_ms": 245.2,
-          "p95_ms": 317.6,
+          "latest_block": 64588634,
+          "p50_ms": 163.8,
+          "p95_ms": 173.9,
           "batch_10_ok": false,
           "get_logs_addr": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 72
+            "sample_logs": 174
           },
           "get_logs_wildcard": {
             "status": "ok",
-            "max_blocks": 100,
-            "sample_logs": 1649
+            "max_blocks": 10,
+            "sample_logs": 392
           },
           "simulate_v1": "supported",
           "provider": "dRPC",
@@ -1173,7 +1175,7 @@
       "slug": "robinhood",
       "name": "Robinhood Chain",
       "chain_id": 4663,
-      "max_block": 144630368,
+      "max_block": 145392079,
       "endpoints": [
         {
           "url": "https://api.blockvectra.com/v1/robinhood_mainnet/public",
@@ -1183,9 +1185,9 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 144630368,
-          "p50_ms": 211.3,
-          "p95_ms": 221.7,
+          "latest_block": 145392079,
+          "p50_ms": 148.2,
+          "p95_ms": 163.4,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
@@ -1209,9 +1211,9 @@
           "cors_header": "*",
           "samples": 5,
           "success_rate": 100.0,
-          "latest_block": 144630273,
-          "p50_ms": 117.5,
-          "p95_ms": 124.8,
+          "latest_block": 145392037,
+          "p50_ms": 56.5,
+          "p95_ms": 146.3,
           "batch_10_ok": true,
           "get_logs_addr": {
             "status": "ok",
@@ -1221,11 +1223,11 @@
           "get_logs_wildcard": {
             "status": "ok",
             "max_blocks": 100,
-            "sample_logs": 1198
+            "sample_logs": 990
           },
-          "simulate_v1": "supported",
+          "simulate_v1": "supported_with_params",
           "provider": "Robinhood Official",
-          "head_lag": 95
+          "head_lag": 42
         }
       ]
     }
