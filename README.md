@@ -1,6 +1,6 @@
 # Public EVM RPC Benchmark & Free-Tier Matrix
 
-> Last updated: `2026-12-27T03:56:01Z` | Chains: `13` | Healthy public endpoints: `42/44`
+> Last updated: `2026-12-28T04:23:10Z` | Chains: `13` | Healthy public endpoints: `44/44`
 >
 > Automated daily run via GitHub Actions using [`bench.py`](./bench.py) and [`doctor.py`](./doctor.py). All endpoints are probed with identical per-host throttled JSON-RPC requests. PRs to add or update endpoints are welcome.
 
@@ -8,9 +8,9 @@
 
 | Provider | Chains Healthy | Avg Success | Fresh Head (Lag <= 1) | `eth_getLogs` >= 100 blk | Browser CORS | Batch 10 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **BlockVectra** | `13/13` | `100.0%` | `13/13` | `9/13` | `13/13` | `13/13` |
-| **Chain Official (per-chain)** | `11/11` | `98.2%` | `0/11` | `9/11` | `11/11` | `11/11` |
-| **dRPC** | `10/12` | `100.0%` | `1/10` | `9/10` | `10/10` | `1/10` |
+| **BlockVectra** | `13/13` | `100.0%` | `13/13` | `8/13` | `13/13` | `13/13` |
+| **dRPC** | `12/12` | `98.3%` | `1/12` | `9/12` | `12/12` | `1/12` |
+| **Chain Official (per-chain)** | `11/11` | `100.0%` | `0/11` | `9/11` | `11/11` | `11/11` |
 | **PublicNode** | `8/8` | `100.0%` | `1/8` | `5/8` | `8/8` | `8/8` |
 
 ## 2. Keyed Free-Tier Limits & Pay-As-You-Go Reference
